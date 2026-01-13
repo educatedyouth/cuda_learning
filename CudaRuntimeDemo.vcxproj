@@ -15,6 +15,14 @@
     <ClInclude Include="include\01_device_query.h" />
     <ClInclude Include="include\04_2d_indexing.h" />
     <ClInclude Include="include\05_matrix_mul.h" />
+    <ClInclude Include="include\06_warp_divergence.h" />
+    <ClInclude Include="include\07_aos_soa.h" />
+    <ClInclude Include="include\08_shared_memory.h" />
+    <ClInclude Include="include\09_grid_stride_shared.h" />
+    <ClInclude Include="include\10_constant_memory.h" />
+    <ClInclude Include="include\11_histogram.h" />
+    <ClInclude Include="include\12_reduce_shuffle.h" />
+    <ClInclude Include="include\13_min_max.h" />
     <ClInclude Include="include\CudaKernels.h" />
     <ClInclude Include="include\cuda_utils.h" />
   </ItemGroup>
@@ -32,6 +40,30 @@
       <FileType>Document</FileType>
     </CudaCompile>
     <CudaCompile Include="src\05_matrix_mul.cu" />
+    <CudaCompile Include="src\06_warp_divergence.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\07_aos_soa.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\08_shared_memory.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\09_grid_stride_shared.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\10_constant_memory.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\11_histogram.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\12_reduce_shuffle.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\13_min_max.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
     <ClCompile Include="src\main.cpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">

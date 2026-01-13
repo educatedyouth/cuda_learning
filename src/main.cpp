@@ -7,6 +7,14 @@
 #include "../include/03_grid_stride.h"
 #include "../include/04_2d_indexing.h"
 #include "../include/05_matrix_mul.h"
+#include "../include/06_warp_divergence.h"
+#include "../include/07_aos_soa.h"
+#include "../include/08_shared_memory.h"
+#include "../include/09_grid_stride_shared.h"
+#include "../include/10_constant_memory.h"
+#include "../include/11_histogram.h"
+#include "../include/12_reduce_shuffle.h"
+#include "../include/13_min_max.h"
 void change(int** a) {
     *a = (int*)malloc(sizeof(int) * 5);
     for (int i = 0; i < 5; i++) {
@@ -39,5 +47,20 @@ int main() {
     matrixAdd2DGridStrideDemo();
     matrixMulDemo();
     matrixMulGeneralDemo();
+	// Level 2.2
+	warpDivergenceDemo();
+    // Level 3.1
+    aosVsSoaDemo();
+	// Level 3.2
+	// sharedMemoryMatMulDemo();
+	// Level 3.3
+    run1DStencilDemo();
+    constantMemoryDemo();
+    // Level 4.2
+	histogramDemo();
+    // Level 4.3
+    reduceDemo();
+    // Level 4.3
+	minMaxDemo();   
     return 0;
 }
