@@ -15,6 +15,14 @@
 #include "../include/11_histogram.h"
 #include "../include/12_reduce_shuffle.h"
 #include "../include/13_min_max.h"
+#include "../include/14_streams.h"
+#include "../include/15_stream_order.h"
+#include "../include/16_unified_vs_zerocopy.h"	
+#include "../include/17_cublas_levels.h"
+#include "../include/18_batched_gemm.h"
+#include "../include/19_covariance.h"  
+#include "../include/20_cufft_radar.h"
+#include "../include/21_cufft_pipeline.h"
 void change(int** a) {
     *a = (int*)malloc(sizeof(int) * 5);
     for (int i = 0; i < 5; i++) {
@@ -61,6 +69,21 @@ int main() {
     // Level 4.3
     reduceDemo();
     // Level 4.3
-	minMaxDemo();   
+	minMaxDemo();
+	// Level 5.1
+	streamDemo(); 
+	streamOrderDemo();  
+	// Level 5.2
+	runMemoryTest();
+    // Level 6.1
+    cublasLevelsDemo();
+    // Level 6.2
+    batchedGemmDemo();
+    // Level 6.3
+    covarianceDemo();
+	// Level 6.4
+	cufftDemo();    
+	// Level 6.5
+	cufftPipelineDemo();    
     return 0;
 }

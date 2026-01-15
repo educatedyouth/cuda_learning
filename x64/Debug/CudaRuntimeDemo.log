@@ -1,10 +1,14 @@
-﻿  Compiling CUDA source file src\13_min_max.cu...
+﻿  Compiling CUDA source file src\20_cufft_radar.cu...
+  Compiling CUDA source file src\21_cufft_pipeline.cu...
   
-  D:\cuda_learning\CudaRuntimeDemo\CudaRuntimeDemo>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\bin\nvcc.exe" -gencode=arch=compute_52,code=\"sm_52,compute_52\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\include"  -G   --keep-dir x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart static  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/Fdx64\Debug\vc143.pdb" -o D:\cuda_learning\CudaRuntimeDemo\CudaRuntimeDemo\x64\Debug\13_min_max.cu.obj "D:\cuda_learning\CudaRuntimeDemo\CudaRuntimeDemo\src\13_min_max.cu" 
+  D:\cuda_learning\CudaRuntimeDemo\CudaRuntimeDemo>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\bin\nvcc.exe" -gencode=arch=compute_52,code=\"sm_52,compute_52\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\include"  -G   --keep-dir x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart static  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/Fdx64\Debug\vc143.pdb" -o D:\cuda_learning\CudaRuntimeDemo\CudaRuntimeDemo\x64\Debug\20_cufft_radar.cu.obj "D:\cuda_learning\CudaRuntimeDemo\CudaRuntimeDemo\src\20_cufft_radar.cu" 
+  
+  D:\cuda_learning\CudaRuntimeDemo\CudaRuntimeDemo>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\bin\nvcc.exe" -gencode=arch=compute_52,code=\"sm_52,compute_52\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\include"  -G   --keep-dir x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart static  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/Fdx64\Debug\vc143.pdb" -o D:\cuda_learning\CudaRuntimeDemo\CudaRuntimeDemo\x64\Debug\21_cufft_pipeline.cu.obj "D:\cuda_learning\CudaRuntimeDemo\CudaRuntimeDemo\src\21_cufft_pipeline.cu" 
 CUDACOMPILE : nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
-  13_min_max.cu
-  tmpxft_000066dc_00000000-7_13_min_max.cudafe1.cpp
+  21_cufft_pipeline.cu
+CUDACOMPILE : nvcc warning : Support for offline compilation for architectures prior to '<compute/sm/lto>_75' will be removed in a future release (Use -Wno-deprecated-gpu-targets to suppress warning).
+  20_cufft_radar.cu
+  tmpxft_0000884c_00000000-7_21_cufft_pipeline.cudafe1.cpp
+  tmpxft_00008744_00000000-7_20_cufft_radar.cudafe1.cpp
   main.cpp
-    正在创建库 D:\cuda_learning\CudaRuntimeDemo\x64\Debug\CudaRuntimeDemo.lib 和对象 D:\cuda_learning\CudaRuntimeDemo\x64\Debug\CudaRuntimeDemo.exp
-LINK : warning LNK4098: 默认库“LIBCMT”与其他库的使用冲突；请使用 /NODEFAULTLIB:library
   CudaRuntimeDemo.vcxproj -> D:\cuda_learning\CudaRuntimeDemo\x64\Debug\CudaRuntimeDemo.exe

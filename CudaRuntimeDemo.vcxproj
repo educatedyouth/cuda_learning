@@ -23,6 +23,14 @@
     <ClInclude Include="include\11_histogram.h" />
     <ClInclude Include="include\12_reduce_shuffle.h" />
     <ClInclude Include="include\13_min_max.h" />
+    <ClInclude Include="include\14_streams.h" />
+    <ClInclude Include="include\15_stream_order.h" />
+    <ClInclude Include="include\16_unified_vs_zerocopy.h" />
+    <ClInclude Include="include\17_cublas_levels.h" />
+    <ClInclude Include="include\18_batched_gemm.h" />
+    <ClInclude Include="include\19_covariance.h" />
+    <ClInclude Include="include\20_cufft_radar.h" />
+    <ClInclude Include="include\21_cufft_pipeline.h" />
     <ClInclude Include="include\CudaKernels.h" />
     <ClInclude Include="include\cuda_utils.h" />
   </ItemGroup>
@@ -64,6 +72,29 @@
     <CudaCompile Include="src\13_min_max.cu">
       <FileType>Document</FileType>
     </CudaCompile>
+    <CudaCompile Include="src\14_streams.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\15_stream_order.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\16_unified_vs_zerocopy.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\17_cublas_levels.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\18_batched_gemm.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\19_covariance.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\20_cufft_radar.cu">
+      <FileType>Document</FileType>
+    </CudaCompile>
+    <CudaCompile Include="src\21_cufft_pipeline.cu" />
+    <ClCompile Include="src\FileName.cpp" />
     <ClCompile Include="src\main.cpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
@@ -107,7 +138,7 @@
     <Link>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <SubSystem>Console</SubSystem>
-      <AdditionalDependencies>cudart_static.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies>cufft.lib;cublas.lib;cuda.lib;cudadevrt.lib;cudart.lib;cudart_static.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
     <CudaCompile>
       <TargetMachinePlatform>64</TargetMachinePlatform>
